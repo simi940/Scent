@@ -1,0 +1,59 @@
+body{
+            background-color: hsl(30, 38%, 92%);
+            margin: 0;
+            padding: 0;
+            place-content: center;
+            display: flex;
+            min-height: 100vh;
+            align-items: center;
+            justify-content: center;
+        }
+.Group{
+    background-color:hsl(0, 0%, 100%);
+    padding: 10px;
+    width: 400px;
+    height: 425px;
+
+
+}
+.perfume{
+    width: 300px;
+}
+.scent{
+    color: grey;
+}
+.Gabriel{
+    font-size: 40px;
+}
+.Parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    border-right: 15px;
+}
+.number{
+display: flex;
+align-items: center;
+}
+.num{
+    color: rgb(3, 70, 3);
+    padding-right: 10px;
+    font-size: 40px;
+}
+.nom{
+    color: grey;
+
+}
+.cart{
+    background-color: green;
+    border-radius: 5px;
+ padding-bottom: 2px;
+}
+.scent{
+    font-size: 16px;
+}
+.text{
+    color:grey ;
+    font-size: 15px;
+}
